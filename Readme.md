@@ -67,7 +67,7 @@ A related set of three SENATI-oriented repositories explores the campus at diffe
 
 - 🧭 [**Aula 3D — Campus virtual**](https://github.com/xwcamor/aula-3d): Laragon-based campus application with PHP/MySQL setup and a separate multiplayer server.
 - 🏢 [**SENATI 4D — Torres Tecnológicas**](https://github.com/xwcamor/proyecto_grupo1): Three.js interactive conceptual model of the ground level of towers A, B and C, including cafeteria/kitchen, library/classroom and conference/attention spaces.
-- 🔺 [**PROYECTO-PIRAMIDE — SENATI WORLD**](https://github.com/StephanyC-goz/PROYECTO-PIRAMIDE): independently maintained companion project by Stephany C. Goz, with a broader 3D campus model, pyramid, exterior areas, cafeteria, Administración Industrial, medical and sports areas, avatars, NPCs and educational features.
+- 🔺 [**PROYECTO-PIRAMIDE — SENATI WORLD**](https://github.com/StephanyC-goz/PROYECTO-PIRAMIDE): independently maintained companion project in the StephanyC-goz GitHub account, with a broader 3D campus model, pyramid, exterior areas, cafeteria, Administración Industrial, medical and sports areas, avatars, NPCs and educational features.
 
 The PROYECTO-PIRAMIDE README documents the databases `aula3d` and `senati_world`. Treat the shared `aula3d` database name as a point to investigate, not proof of schema compatibility; back up and compare SQL structures before attempting to reuse data across projects.
 
